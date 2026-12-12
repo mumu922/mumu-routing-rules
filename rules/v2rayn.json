@@ -1,0 +1,141 @@
+[
+  {
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:private"
+    ],
+    "enabled": true,
+    "remarks": "直连-局域网及保留IP"
+  },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:private"
+    ],
+    "enabled": true,
+    "remarks": "直连-局域网域名"
+  },
+  {
+    "outboundTag": "direct",
+    "ip": [
+      "100.64.0.0/10"
+    ],
+    "enabled": true,
+    "remarks": "直连-运营商共享地址段"
+  },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "domain:alidns.com",
+      "domain:doh.pub",
+      "domain:dot.pub"
+    ],
+    "enabled": true,
+    "remarks": "直连-国内DNS服务域名"
+  },
+  {
+    "outboundTag": "direct",
+    "ip": [
+      "223.5.5.5",
+      "223.6.6.6",
+      "2400:3200::1",
+      "2400:3200:baba::1",
+      "119.29.29.29",
+      "1.12.12.12",
+      "120.53.53.53"
+    ],
+    "enabled": true,
+    "remarks": "直连-国内DNS服务器IP"
+  },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "domain:academy.amd.com",
+      "domain:academia.amd.com"
+    ],
+    "enabled": true,
+    "remarks": "直连-AMD开发者站点"
+  },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "domain:baidu.com",
+      "domain:baidupcs.com",
+      "domain:baidupan.com",
+      "domain:baidupan-control.com",
+      "domain:baidubce.com",
+      "domain:bcebos.com",
+      "domain:bdstatic.com",
+      "domain:bdimg.com",
+      "domain:baiducontent.com"
+    ],
+    "enabled": true,
+    "remarks": "直连-百度网盘及百度CDN"
+  },
+  {
+    "outboundTag": "proxy",
+    "domain": [
+      "domain:google.com",
+      "domain:googleapis.com",
+      "domain:googleapis.cn",
+      "domain:gstatic.com",
+      "domain:googleusercontent.com",
+      "domain:cloudcode-pa.googleapis.com",
+      "domain:generativelanguage.googleapis.com",
+      "domain:antigravity.google"
+    ],
+    "enabled": true,
+    "remarks": "代理-Google及AI接口"
+  },
+  {
+    "outboundTag": "proxy",
+    "domain": [
+      "domain:chatgpt.com",
+      "domain:openai.com",
+      "domain:oaistatic.com",
+      "domain:oaiusercontent.com",
+      "domain:claude.ai",
+      "domain:anthropic.com"
+    ],
+    "enabled": true,
+    "remarks": "代理-ChatGPT及Claude"
+  },
+  {
+    "outboundTag": "proxy",
+    "domain": [
+      "domain:github.com",
+      "domain:githubusercontent.com",
+      "domain:githubassets.com",
+      "domain:github.io"
+    ],
+    "enabled": true,
+    "remarks": "代理-GitHub"
+  },
+  {
+    "outboundTag": "proxy",
+    "domain": [
+      "geosite:google",
+      "geosite:youtube",
+      "geosite:twitter",
+      "geosite:facebook"
+    ],
+    "enabled": true,
+    "remarks": "代理-Google及主流海外平台"
+  },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:cn"
+    ],
+    "enabled": true,
+    "remarks": "直连-中国大陆域名"
+  },
+  {
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:cn"
+    ],
+    "enabled": true,
+    "remarks": "直连-中国大陆IP"
+  }
+]

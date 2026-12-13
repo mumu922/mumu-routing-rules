@@ -1,76 +1,10 @@
 [
   {
-    "outboundTag": "direct",
-    "ip": [
-      "geoip:private"
-    ],
+    "outboundTag": "block",
+    "port": "443",
+    "network": "udp",
     "enabled": true,
-    "remarks": "直连-局域网及保留IP"
-  },
-  {
-    "outboundTag": "direct",
-    "domain": [
-      "geosite:private"
-    ],
-    "enabled": true,
-    "remarks": "直连-局域网域名"
-  },
-  {
-    "outboundTag": "direct",
-    "ip": [
-      "100.64.0.0/10"
-    ],
-    "enabled": true,
-    "remarks": "直连-运营商共享地址段"
-  },
-  {
-    "outboundTag": "direct",
-    "domain": [
-      "domain:alidns.com",
-      "domain:doh.pub",
-      "domain:dot.pub"
-    ],
-    "enabled": true,
-    "remarks": "直连-国内DNS服务域名"
-  },
-  {
-    "outboundTag": "direct",
-    "ip": [
-      "223.5.5.5",
-      "223.6.6.6",
-      "2400:3200::1",
-      "2400:3200:baba::1",
-      "119.29.29.29",
-      "1.12.12.12",
-      "120.53.53.53"
-    ],
-    "enabled": true,
-    "remarks": "直连-国内DNS服务器IP"
-  },
-  {
-    "outboundTag": "direct",
-    "domain": [
-      "domain:academy.amd.com",
-      "domain:academia.amd.com"
-    ],
-    "enabled": true,
-    "remarks": "直连-AMD开发者站点"
-  },
-  {
-    "outboundTag": "direct",
-    "domain": [
-      "domain:baidu.com",
-      "domain:baidupcs.com",
-      "domain:baidupan.com",
-      "domain:baidupan-control.com",
-      "domain:baidubce.com",
-      "domain:bcebos.com",
-      "domain:bdstatic.com",
-      "domain:bdimg.com",
-      "domain:baiducontent.com"
-    ],
-    "enabled": true,
-    "remarks": "直连-百度网盘及百度CDN"
+    "remarks": "阻断udp443"
   },
   {
     "outboundTag": "proxy",
@@ -121,6 +55,109 @@
     ],
     "enabled": true,
     "remarks": "代理-Google及主流海外平台"
+  },
+  {
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:private"
+    ],
+    "enabled": true,
+    "remarks": "直连-局域网及保留IP"
+  },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:private"
+    ],
+    "enabled": true,
+    "remarks": "直连-局域网域名"
+  },
+  {
+    "outboundTag": "direct",
+    "ip": [
+      "100.64.0.0/10"
+    ],
+    "enabled": true,
+    "remarks": "直连-运营商共享地址段"
+  },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "domain:alidns.com",
+      "domain:doh.pub",
+      "domain:dot.pub",
+      "domain:360.cn",
+      "domain:onedns.net"
+    ],
+    "enabled": true,
+    "remarks": "直连-国内DNS服务域名"
+  },
+  {
+    "outboundTag": "direct",
+    "ip": [
+      "223.5.5.5",
+      "223.6.6.6",
+      "2400:3200::1",
+      "2400:3200:baba::1",
+      "119.29.29.29",
+      "1.12.12.12",
+      "120.53.53.53",
+      "2402:4e00::",
+      "2402:4e00:1::",
+      "180.76.76.76",
+      "2400:da00::6666",
+      "114.114.114.114",
+      "114.114.115.115",
+      "114.114.114.119",
+      "114.114.115.119",
+      "114.114.114.110",
+      "114.114.115.110",
+      "180.184.1.1",
+      "180.184.2.2",
+      "101.226.4.6",
+      "218.30.118.6",
+      "123.125.81.6",
+      "140.207.198.6",
+      "1.2.4.8",
+      "210.2.4.8",
+      "52.80.66.66",
+      "117.50.22.22",
+      "2400:7fc0:849e:200::4",
+      "2404:c2c0:85d8:901::4",
+      "117.50.10.10",
+      "52.80.52.52",
+      "2400:7fc0:849e:200::8",
+      "2404:c2c0:85d8:901::8",
+      "117.50.60.30",
+      "52.80.60.30"
+    ],
+    "enabled": true,
+    "remarks": "直连-国内DNS服务器IP"
+  },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "domain:academy.amd.com",
+      "domain:academia.amd.com"
+    ],
+    "enabled": true,
+    "remarks": "直连-AMD开发者站点"
+  },
+  {
+    "outboundTag": "direct",
+    "domain": [
+      "domain:baidu.com",
+      "domain:baidupcs.com",
+      "domain:baidupan.com",
+      "domain:baidupan-control.com",
+      "domain:baidubce.com",
+      "domain:bcebos.com",
+      "domain:bdstatic.com",
+      "domain:bdimg.com",
+      "domain:baiducontent.com"
+    ],
+    "enabled": true,
+    "remarks": "直连-百度网盘及百度CDN"
   },
   {
     "outboundTag": "direct",

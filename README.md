@@ -2,7 +2,7 @@
 
 沐木自用的 v2rayN 分流规则。只包含域名、IP、端口/协议等分流条件和 `direct` / `proxy` / `block` 出站标签，不包含节点、订阅、密码或个人域名。
 
-当前 v2.1.0：15 条规则，在 v2rayN 官方「V4-绕过大陆(Whitelist)」基础上扩展。
+当前 v2.1.1：16 条规则，在 v2rayN 官方「V4-绕过大陆(Whitelist)」基础上扩展。
 
 ## 在线地址
 
@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/mumu922/mumu-routing-rules/main/rules/v2rayn.j
 3. 在「可选地址 (Url)」里填入上面的地址。
 4. 点「从订阅 Url 中导入规则」。
 5. 弹窗「是否追加规则？选择"是"则追加，选择"否"则全部替换。」选「否」（桌面版弹窗按钮写作「取消」）。
-6. 点「确定」，看到「操作成功」。这条规则集的「数量」应为 15。
+6. 点「确定」，看到「操作成功」。这条规则集的「数量」应为 16。
 7. 回到「路由设置」，选中这条规则集，按回车或右键 →「设为活动规则」。只有设为活动规则的那条参与分流（Windows 版该行高亮，桌面版最左侧勾选框打勾）。
 
 规则更新后，双击这条规则集，重复第 3–6 步；它已经是活动规则，不用再设置。
@@ -29,7 +29,7 @@ https://raw.githubusercontent.com/mumu922/mumu-routing-rules/main/rules/v2rayn.j
 ## 规则内容
 
 - 第 1 条「阻断udp443」：全局拦截 UDP 443（QUIC/HTTP3），浏览器会自动回落 TCP 443。与官方 V4 模板一致。
-- 代理：Google 及 AI 接口、ChatGPT/Claude、GitHub，以及 geosite:google / youtube / twitter / facebook。
+- 代理：Google 及 AI 接口、ChatGPT/Claude、GitHub、GitHub 系域名（geosite:github，含 ghcr.io、npm 等）及 NuGet，以及 geosite:google / youtube / twitter / facebook。
 - 直连：局域网与私有地址、100.64.0.0/10、国内公共 DNS（域名和 IP）、AMD 开发者站点、百度网盘及百度 CDN、微软账户与 Office/Windows（geosite:microsoft）、geosite:cn、geoip:cn。
 - 未匹配的流量走「最终出站」，保持默认（proxy）即为走代理。
 

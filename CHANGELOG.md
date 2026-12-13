@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.1.1 — 2026-12-14
+
+- 新增「代理-GitHub系域名及NuGet」：`geosite:github`，并单列 `domain:nuget.org`，共 16 条规则。
+- 原因：v2.1.0 的 `geosite:microsoft` 把 GitHub 系域名（ghcr.io、npm、nuget 等）一并带入直连。
+- 原有 15 条规则全部保留，无删减、无出站改动。
+- 本地验证：Xray 26.11.9 配置校验通过；12 个测试目标路由实测符合预期（GitHub 系及 NuGet 走 proxy，微软及百度走 direct）。
+
 ## v2.1.0 — 2026-12-14
 
 - 新增「直连-微软及账户服务」：`geosite:microsoft` 走 direct，共 15 条规则。

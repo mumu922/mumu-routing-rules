@@ -48,6 +48,15 @@
   {
     "outboundTag": "proxy",
     "domain": [
+      "geosite:github",
+      "domain:nuget.org"
+    ],
+    "enabled": true,
+    "remarks": "代理-GitHub系域名及NuGet"
+  },
+  {
+    "outboundTag": "proxy",
+    "domain": [
       "geosite:google",
       "geosite:youtube",
       "geosite:twitter",

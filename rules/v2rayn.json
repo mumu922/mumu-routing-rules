@@ -185,6 +185,28 @@
   {
     "outboundTag": "direct",
     "domain": [
+      "domain:mp.microsoft.com",
+      "domain:s-microsoft.com",
+      "domain:storequality.microsoft.com",
+      "full:img-prod-cms-rt-microsoft-com.akamaized.net",
+      "full:cdn.content.prod.cms.rt.microsoft.com",
+      "full:storecatalogrevocation.blob.core.windows.net",
+      "domain:windowsphone.com",
+      "domain:login.live.com",
+      "domain:login.microsoftonline.com",
+      "domain:login.microsoft.com",
+      "domain:login.windows.net",
+      "domain:account.live.com",
+      "domain:account.microsoft.com",
+      "domain:aadcdn.msftauth.net",
+      "domain:amcdn.msftauth.net"
+    ],
+    "enabled": true,
+    "remarks": "直连-微软商店及账户关键链路"
+  },
+  {
+    "outboundTag": "direct",
+    "domain": [
       "geosite:microsoft"
     ],
     "enabled": true,

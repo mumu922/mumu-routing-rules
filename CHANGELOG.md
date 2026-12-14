@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.1.3 — 2026-12-14
+
+- 新增「直连-微软商店及账户关键链路」：商店目录/购买/授权/下载（`mp.microsoft.com`、`s-microsoft.com`、`storequality.microsoft.com`、`windowsphone.com`）、登录与账户（`login.live.com`、`login.microsoftonline.com`、`login.microsoft.com`、`login.windows.net`、`account.live.com`、`account.microsoft.com`、`aadcdn.msftauth.net`、`amcdn.msftauth.net`），以及商店图片与吊销清单所在的固定主机名（`img-prod-cms-rt-microsoft-com.akamaized.net`、`cdn.content.prod.cms.rt.microsoft.com`、`storecatalogrevocation.blob.core.windows.net`）走 direct，共 18 条规则。
+- 原因：微软商店的目录、购买、授权和下载都依赖这批固定主机名，单列出来后固定为直连，不随 `geosite:microsoft` 分类的后续增删而漂移。
+- 原有 17 条规则全部保留，无删减、无出站改动。
+- 本地验证：Xray 26.11.9 配置校验通过；51 个微软商店/下载/账户/CDN 域名全部 direct；13 项回归目标（GitHub 系、NuGet、Google、YouTube、ChatGPT、Claude 走 proxy，百度、微软账户、商店域名走 direct）全部符合预期。
+- 边界说明：规则只决定已进入内核的流量往哪走。UWP 应用若被系统拦在本地环回之外，连不到代理端口，不在规则集能作用的范围内。
+
 ## v2.1.2 — 2026-12-14
 
 - 新增「直连-证书吊销查询(CRL/OCSP)」：`digicert.com`、`entrust.net`、`sectigo.com`、`usertrust.com`、`globalsign.com`、`comodoca.com`、`letsencrypt.org` 走 direct，共 17 条规则。

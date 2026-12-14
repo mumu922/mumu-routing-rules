@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.1.4 — 2026-12-14
+
+- 新增「代理-测速与IP查询」：`ippure.com`、`fast.com` 走 proxy，共 19 条规则。
+- 原因：这两个站点用于测速和查看出口 IP，必须经过代理才能反映节点出口。
+- 原有 18 条规则全部保留，无删减、无出站改动。
+- 本地验证：Xray 26.11.9 配置校验通过；`ippure.com`、`fast.com`、`api.fast.com` 均走 proxy；13 项回归目标（GitHub 系、NuGet、Google、YouTube、ChatGPT、Claude 走 proxy，百度、微软账户、微软商店域名走 direct）全部符合预期。
+
 ## v2.1.3 — 2026-12-14
 
 - 新增「直连-微软商店及账户关键链路」：商店目录/购买/授权/下载（`mp.microsoft.com`、`s-microsoft.com`、`storequality.microsoft.com`、`windowsphone.com`）、登录与账户（`login.live.com`、`login.microsoftonline.com`、`login.microsoft.com`、`login.windows.net`、`account.live.com`、`account.microsoft.com`、`aadcdn.msftauth.net`、`amcdn.msftauth.net`），以及商店图片与吊销清单所在的固定主机名（`img-prod-cms-rt-microsoft-com.akamaized.net`、`cdn.content.prod.cms.rt.microsoft.com`、`storecatalogrevocation.blob.core.windows.net`）走 direct，共 18 条规则。

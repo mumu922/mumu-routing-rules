@@ -66,6 +66,15 @@
     "remarks": "代理-Google及主流海外平台"
   },
   {
+    "outboundTag": "proxy",
+    "domain": [
+      "domain:ippure.com",
+      "domain:fast.com"
+    ],
+    "enabled": true,
+    "remarks": "代理-测速与IP查询"
+  },
+  {
     "outboundTag": "direct",
     "ip": [
       "geoip:private"

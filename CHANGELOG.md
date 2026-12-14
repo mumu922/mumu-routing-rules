@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.2.0 — 2026-12-15
+
+- 规则集精简为 11 条，采用 v2rayN 官方「V4-绕过大陆(Whitelist)」的 8 条骨架（阻断udp443、代理 `geosite:google`、`geoip:private`、`geosite:private`、国内 DNS IP/域名、`geosite:cn`、`geoip:cn`），另保留三组官方模板没有的直连例外：微软商店及账户关键链路、证书吊销查询(CRL/OCSP)、AMD 开发者站点。
+- 删除 7 条与官方模板行为一致的规则：代理-ChatGPT及Claude、代理-GitHub、代理-GitHub系域名及NuGet、代理-Google及主流海外平台、代理-测速与IP查询、直连-运营商共享地址段(100.64/10)、直连-百度网盘及百度CDN；代理-Google及AI接口 由手写域名列表改为 `geosite:google`（实测已覆盖原手写域名及 YouTube 等）。
+- 微软商店及账户窄清单补充 `domain:store.microsoft.com`（回归测试发现 api.store.microsoft.com 未被覆盖）。
+- 新增 `scripts/verify_routing.py` 回归脚本（84 个目标，含域名与 IP），改规则前后运行。
+- 本地验证：Xray 26.11.9，84/84 目标通过；与官方模板 45 项目标对照，仅微软商店/登录/账户、CRL/OCSP、AMD 三组存在预期差异，其余行为一致。
+- 前提：路由项「最终出站」保持默认 proxy；若改为 direct，需要改用保留显式代理规则的版本。
+
 ## v2.1.5 — 2026-12-14
 
 - 移除「直连-微软及账户服务」（`geosite:microsoft` 整类直连），保留「直连-微软商店及账户关键链路」，共 18 条规则。

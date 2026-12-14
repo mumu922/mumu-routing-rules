@@ -9,70 +9,10 @@
   {
     "outboundTag": "proxy",
     "domain": [
-      "domain:google.com",
-      "domain:googleapis.com",
-      "domain:googleapis.cn",
-      "domain:gstatic.com",
-      "domain:googleusercontent.com",
-      "domain:cloudcode-pa.googleapis.com",
-      "domain:generativelanguage.googleapis.com",
-      "domain:antigravity.google"
+      "geosite:google"
     ],
     "enabled": true,
     "remarks": "代理-Google及AI接口"
-  },
-  {
-    "outboundTag": "proxy",
-    "domain": [
-      "domain:chatgpt.com",
-      "domain:openai.com",
-      "domain:oaistatic.com",
-      "domain:oaiusercontent.com",
-      "domain:claude.ai",
-      "domain:anthropic.com"
-    ],
-    "enabled": true,
-    "remarks": "代理-ChatGPT及Claude"
-  },
-  {
-    "outboundTag": "proxy",
-    "domain": [
-      "domain:github.com",
-      "domain:githubusercontent.com",
-      "domain:githubassets.com",
-      "domain:github.io"
-    ],
-    "enabled": true,
-    "remarks": "代理-GitHub"
-  },
-  {
-    "outboundTag": "proxy",
-    "domain": [
-      "geosite:github",
-      "domain:nuget.org"
-    ],
-    "enabled": true,
-    "remarks": "代理-GitHub系域名及NuGet"
-  },
-  {
-    "outboundTag": "proxy",
-    "domain": [
-      "geosite:google",
-      "geosite:youtube",
-      "geosite:twitter",
-      "geosite:facebook"
-    ],
-    "enabled": true,
-    "remarks": "代理-Google及主流海外平台"
-  },
-  {
-    "outboundTag": "proxy",
-    "domain": [
-      "domain:ippure.com",
-      "domain:fast.com"
-    ],
-    "enabled": true,
-    "remarks": "代理-测速与IP查询"
   },
   {
     "outboundTag": "direct",
@@ -89,26 +29,6 @@
     ],
     "enabled": true,
     "remarks": "直连-局域网域名"
-  },
-  {
-    "outboundTag": "direct",
-    "ip": [
-      "100.64.0.0/10"
-    ],
-    "enabled": true,
-    "remarks": "直连-运营商共享地址段"
-  },
-  {
-    "outboundTag": "direct",
-    "domain": [
-      "domain:alidns.com",
-      "domain:doh.pub",
-      "domain:dot.pub",
-      "domain:360.cn",
-      "domain:onedns.net"
-    ],
-    "enabled": true,
-    "remarks": "直连-国内DNS服务域名"
   },
   {
     "outboundTag": "direct",
@@ -155,27 +75,37 @@
   {
     "outboundTag": "direct",
     "domain": [
-      "domain:academy.amd.com",
-      "domain:academia.amd.com"
+      "domain:alidns.com",
+      "domain:doh.pub",
+      "domain:dot.pub",
+      "domain:360.cn",
+      "domain:onedns.net"
     ],
     "enabled": true,
-    "remarks": "直连-AMD开发者站点"
+    "remarks": "直连-国内DNS服务域名"
   },
   {
     "outboundTag": "direct",
     "domain": [
-      "domain:baidu.com",
-      "domain:baidupcs.com",
-      "domain:baidupan.com",
-      "domain:baidupan-control.com",
-      "domain:baidubce.com",
-      "domain:bcebos.com",
-      "domain:bdstatic.com",
-      "domain:bdimg.com",
-      "domain:baiducontent.com"
+      "domain:mp.microsoft.com",
+      "domain:store.microsoft.com",
+      "domain:s-microsoft.com",
+      "domain:storequality.microsoft.com",
+      "full:img-prod-cms-rt-microsoft-com.akamaized.net",
+      "full:cdn.content.prod.cms.rt.microsoft.com",
+      "full:storecatalogrevocation.blob.core.windows.net",
+      "domain:windowsphone.com",
+      "domain:login.live.com",
+      "domain:login.microsoftonline.com",
+      "domain:login.microsoft.com",
+      "domain:login.windows.net",
+      "domain:account.live.com",
+      "domain:account.microsoft.com",
+      "domain:aadcdn.msftauth.net",
+      "domain:amcdn.msftauth.net"
     ],
     "enabled": true,
-    "remarks": "直连-百度网盘及百度CDN"
+    "remarks": "直连-微软商店及账户关键链路"
   },
   {
     "outboundTag": "direct",
@@ -194,24 +124,11 @@
   {
     "outboundTag": "direct",
     "domain": [
-      "domain:mp.microsoft.com",
-      "domain:s-microsoft.com",
-      "domain:storequality.microsoft.com",
-      "full:img-prod-cms-rt-microsoft-com.akamaized.net",
-      "full:cdn.content.prod.cms.rt.microsoft.com",
-      "full:storecatalogrevocation.blob.core.windows.net",
-      "domain:windowsphone.com",
-      "domain:login.live.com",
-      "domain:login.microsoftonline.com",
-      "domain:login.microsoft.com",
-      "domain:login.windows.net",
-      "domain:account.live.com",
-      "domain:account.microsoft.com",
-      "domain:aadcdn.msftauth.net",
-      "domain:amcdn.msftauth.net"
+      "domain:academy.amd.com",
+      "domain:academia.amd.com"
     ],
     "enabled": true,
-    "remarks": "直连-微软商店及账户关键链路"
+    "remarks": "直连-AMD开发者站点"
   },
   {
     "outboundTag": "direct",

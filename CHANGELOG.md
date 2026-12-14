@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.1.2 — 2026-12-14
+
+- 新增「直连-证书吊销查询(CRL/OCSP)」：`digicert.com`、`entrust.net`、`sectigo.com`、`usertrust.com`、`globalsign.com`、`comodoca.com`、`letsencrypt.org` 走 direct，共 17 条规则。
+- 原因：这些 CA 的 CRL/OCSP 域名不在 `geosite:microsoft` 内，微软账户登录过程中拉取吊销列表时仍走代理，多一层可能失败的依赖。
+- 原有 16 条规则全部保留，无删减、无出站改动。
+- 本地验证：Xray 26.11.9 配置校验通过；新增 7 个 CRL/OCSP 目标全部 direct，微软登录、GitHub、百度等回归目标路由不变。
+
 ## v2.1.1 — 2026-12-14
 
 - 新增「代理-GitHub系域名及NuGet」：`geosite:github`，并单列 `domain:nuget.org`，共 16 条规则。

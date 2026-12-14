@@ -171,6 +171,20 @@
   {
     "outboundTag": "direct",
     "domain": [
+      "domain:digicert.com",
+      "domain:entrust.net",
+      "domain:sectigo.com",
+      "domain:usertrust.com",
+      "domain:globalsign.com",
+      "domain:comodoca.com",
+      "domain:letsencrypt.org"
+    ],
+    "enabled": true,
+    "remarks": "直连-证书吊销查询(CRL/OCSP)"
+  },
+  {
+    "outboundTag": "direct",
+    "domain": [
       "geosite:microsoft"
     ],
     "enabled": true,

@@ -216,14 +216,6 @@
   {
     "outboundTag": "direct",
     "domain": [
-      "geosite:microsoft"
-    ],
-    "enabled": true,
-    "remarks": "直连-微软及账户服务"
-  },
-  {
-    "outboundTag": "direct",
-    "domain": [
       "geosite:cn"
     ],
     "enabled": true,

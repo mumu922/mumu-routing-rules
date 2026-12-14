@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.1.5 — 2026-12-14
+
+- 移除「直连-微软及账户服务」（`geosite:microsoft` 整类直连），保留「直连-微软商店及账户关键链路」，共 18 条规则。
+- 原因：整类直连把 Bing、Office、OneDrive、SharePoint、Azure、Azure DevOps、Visual Studio、Teams、Outlook 一并拉成直连，偏离官方 V4「大陆直连、其余走代理」的语义，国内直连这些服务反而更慢。原本要修的问题（登录 0x80190001、商店直连）已由窄清单覆盖。
+- 微软商店目录、购买、授权、下载、登录、账户、商店 CDN 仍为 direct；Bing/Office/Azure/VS 等恢复走代理。
+- 本地验证：Xray 26.11.9 配置校验通过；27 项实测全部符合：商店、登录、账户、CDN、百度走 direct，Bing、Office、Azure、VS、Teams、Outlook、OneDrive、GitHub、Google、Claude、ippure、fast.com 走 proxy。
+
 ## v2.1.4 — 2026-12-14
 
 - 新增「代理-测速与IP查询」：`ippure.com`、`fast.com` 走 proxy，共 19 条规则。
